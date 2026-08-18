@@ -1,3 +1,5 @@
+
+
 # Activity Tracker — KORTEX
 
 **Watch what Claude Code is doing, live.** A plugin that animates your session as a flow
@@ -14,7 +16,7 @@ context tracking from the transcript. Pure Node, zero dependencies, local-only.
 ```
 
 Restart Claude Code, then open **http://127.0.0.1:39000/flow.html**. The viewer autostarts
-on every session — nothing else to run.
+on every session (unless tracking is off) — nothing else to run.
 
 **Tip:** in `/plugin` → **Marketplaces** → `kortex`, enable **auto-update** so future
 versions arrive automatically.
